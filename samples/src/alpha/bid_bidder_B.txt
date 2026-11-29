@@ -1,0 +1,13 @@
+QUOTATION - Bidder B (sample bid written for the BidBench demo)
+Project Alpha - LV switchgear per spec 26 23 00
+Base bid: $448,500
+Our price includes:
+- Delivery FOB jobsite with unloading and rigging into MER-1
+- NETA ATS acceptance testing
+- Startup: 3 days of field engineer on site
+- Arc flash and coordination study with labels
+- Owner training: 8 hours
+- Spare parts: one spare 1600 A drawout breaker
+- Warranty: 2 years from substantial completion
+Lead time: 34-38 weeks after approved submittals
+Firm price for 60 days.

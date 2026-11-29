@@ -1,0 +1,483 @@
+{
+  "specialist": "delivery_risk",
+  "as_of": "2026-11-30",
+  "buffer_days": 14,
+  "summary": {
+    "high": 2,
+    "medium": 1,
+    "unknown": 0,
+    "low (inside float)": 0,
+    "low": 1
+  },
+  "items": [
+    {
+      "po": "PO-104",
+      "item": "Transformer TX-1 3000 kVA",
+      "vendor": "Vendor T (sample)",
+      "sources": [
+        {
+          "document": "po_log.csv",
+          "page": 1,
+          "line": 4,
+          "quote": "PO-104, Transformer TX-1 3000 kVA, transformer, Vendor T (sample), 2026-08-15, 2026-09-10, 52-60, 2027-10-15, in production"
+        },
+        {
+          "document": "schedule.csv",
+          "page": 1,
+          "line": 5,
+          "quote": "A-330, Set transformer TX-1 at pad, 2027-09-06, 5, TX-1"
+        }
+      ],
+      "schedule_activity": "Set transformer TX-1 at pad",
+      "need_date": "2027-09-06",
+      "required_on_site": "2027-08-23",
+      "total_float_days": 5,
+      "forecast": {
+        "equipment_type": "transformer",
+        "quoted_weeks": [
+          52.0,
+          60.0
+        ],
+        "p50_weeks": 60.7,
+        "p90_weeks": 78.5,
+        "slip_ratio_p50": 1.08,
+        "slip_ratio_p90": 1.31,
+        "basis": "only 2 past transformer deliveries, so all 16 past deliveries were pooled",
+        "confidence": 0.55,
+        "needs_human": true,
+        "sources": [
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 2,
+            "quote": "switchgear, 30, 33, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 3,
+            "quote": "switchgear, 26, 31, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 4,
+            "quote": "switchgear, 32, 32, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 5,
+            "quote": "switchgear, 28, 36, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 6,
+            "quote": "switchgear, 34, 35, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 7,
+            "quote": "switchgear, 30, 34, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 8,
+            "quote": "generator, 40, 44, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 9,
+            "quote": "generator, 44, 47, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 10,
+            "quote": "generator, 42, 42, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 11,
+            "quote": "transformer, 52, 61, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 12,
+            "quote": "transformer, 56, 58, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 13,
+            "quote": "ups, 18, 18, past project record (sample)"
+          }
+        ]
+      },
+      "arrival": {
+        "p50": "2027-11-08",
+        "p90": "2028-03-12",
+        "clock_starts": "2026-09-10"
+      },
+      "days_late": {
+        "p50": 77,
+        "p90": 202
+      },
+      "risk": "high",
+      "assumption": null,
+      "actions": [
+        "Ask the vendor for a production slot and a ship date in writing; review weekly.",
+        "Look at partial or early shipment, an alternative source, or resequencing the install activity.",
+        "The vendor's promised ship date 2027-10-15 is already after the required-on-site date 2027-08-23."
+      ],
+      "confidence": 0.55,
+      "needs_human": true
+    },
+    {
+      "po": "PO-105",
+      "item": "Chiller CH-1 500 tons",
+      "vendor": "Vendor C2 (sample)",
+      "sources": [
+        {
+          "document": "po_log.csv",
+          "page": 1,
+          "line": 5,
+          "quote": "PO-105, Chiller CH-1 500 tons, chiller, Vendor C2 (sample), 2026-10-01, , 20-24, , awaiting submittal"
+        },
+        {
+          "document": "schedule.csv",
+          "page": 1,
+          "line": 6,
+          "quote": "A-340, Set chiller CH-1 on roof, 2027-04-19, 15, CH-1"
+        }
+      ],
+      "schedule_activity": "Set chiller CH-1 on roof",
+      "need_date": "2027-04-19",
+      "required_on_site": "2027-04-05",
+      "total_float_days": 15,
+      "forecast": {
+        "equipment_type": "chiller",
+        "quoted_weeks": [
+          20.0,
+          24.0
+        ],
+        "p50_weeks": 23.8,
+        "p90_weeks": 31.4,
+        "slip_ratio_p50": 1.08,
+        "slip_ratio_p90": 1.31,
+        "basis": "only 0 past chiller deliveries, so all 16 past deliveries were pooled",
+        "confidence": 0.55,
+        "needs_human": true,
+        "sources": [
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 2,
+            "quote": "switchgear, 30, 33, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 3,
+            "quote": "switchgear, 26, 31, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 4,
+            "quote": "switchgear, 32, 32, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 5,
+            "quote": "switchgear, 28, 36, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 6,
+            "quote": "switchgear, 34, 35, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 7,
+            "quote": "switchgear, 30, 34, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 8,
+            "quote": "generator, 40, 44, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 9,
+            "quote": "generator, 44, 47, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 10,
+            "quote": "generator, 42, 42, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 11,
+            "quote": "transformer, 52, 61, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 12,
+            "quote": "transformer, 56, 58, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 13,
+            "quote": "ups, 18, 18, past project record (sample)"
+          }
+        ]
+      },
+      "arrival": {
+        "p50": "2027-05-15",
+        "p90": "2027-07-07",
+        "clock_starts": "2026-11-30"
+      },
+      "days_late": {
+        "p50": 40,
+        "p90": 93
+      },
+      "risk": "high",
+      "assumption": "Submittal not approved yet: forecast assumes approval today, so this is the best case.",
+      "actions": [
+        "Get the submittal approved now: the lead-time clock has not started.",
+        "Ask the vendor for a production slot and a ship date in writing; review weekly.",
+        "Look at partial or early shipment, an alternative source, or resequencing the install activity."
+      ],
+      "confidence": 0.44,
+      "needs_human": true
+    },
+    {
+      "po": "PO-102",
+      "item": "Generator GEN-1 2000 kW",
+      "vendor": "Vendor G (sample)",
+      "sources": [
+        {
+          "document": "po_log.csv",
+          "page": 1,
+          "line": 2,
+          "quote": "PO-102, Generator GEN-1 2000 kW, generator, Vendor G (sample), 2026-09-01, 2026-10-05, 40-44, 2027-07-30, in production"
+        },
+        {
+          "document": "schedule.csv",
+          "page": 1,
+          "line": 3,
+          "quote": "A-310, Set generator GEN-1, 2027-08-16, 25, GEN-1"
+        }
+      ],
+      "schedule_activity": "Set generator GEN-1",
+      "need_date": "2027-08-16",
+      "required_on_site": "2027-08-02",
+      "total_float_days": 25,
+      "forecast": {
+        "equipment_type": "generator",
+        "quoted_weeks": [
+          40.0,
+          44.0
+        ],
+        "p50_weeks": 45.5,
+        "p90_weeks": 57.6,
+        "slip_ratio_p50": 1.08,
+        "slip_ratio_p90": 1.31,
+        "basis": "only 3 past generator deliveries, so all 16 past deliveries were pooled",
+        "confidence": 0.55,
+        "needs_human": true,
+        "sources": [
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 2,
+            "quote": "switchgear, 30, 33, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 3,
+            "quote": "switchgear, 26, 31, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 4,
+            "quote": "switchgear, 32, 32, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 5,
+            "quote": "switchgear, 28, 36, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 6,
+            "quote": "switchgear, 34, 35, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 7,
+            "quote": "switchgear, 30, 34, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 8,
+            "quote": "generator, 40, 44, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 9,
+            "quote": "generator, 44, 47, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 10,
+            "quote": "generator, 42, 42, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 11,
+            "quote": "transformer, 52, 61, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 12,
+            "quote": "transformer, 56, 58, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 13,
+            "quote": "ups, 18, 18, past project record (sample)"
+          }
+        ]
+      },
+      "arrival": {
+        "p50": "2027-08-19",
+        "p90": "2027-11-12",
+        "clock_starts": "2026-10-05"
+      },
+      "days_late": {
+        "p50": 17,
+        "p90": 102
+      },
+      "risk": "medium",
+      "assumption": null,
+      "actions": [
+        "Ask the vendor for a production slot and a ship date in writing; review weekly.",
+        "Look at partial or early shipment, an alternative source, or resequencing the install activity."
+      ],
+      "confidence": 0.55,
+      "needs_human": true
+    },
+    {
+      "po": "PO-103",
+      "item": "UPS UPS-1 750 kVA",
+      "vendor": "Vendor U (sample)",
+      "sources": [
+        {
+          "document": "po_log.csv",
+          "page": 1,
+          "line": 3,
+          "quote": "PO-103, UPS UPS-1 750 kVA, ups, Vendor U (sample), 2026-10-10, 2026-11-02, 16-20, 2027-03-12, in production"
+        },
+        {
+          "document": "schedule.csv",
+          "page": 1,
+          "line": 4,
+          "quote": "A-320, Set UPS UPS-1, 2027-05-03, 40, UPS-1"
+        }
+      ],
+      "schedule_activity": "Set UPS UPS-1",
+      "need_date": "2027-05-03",
+      "required_on_site": "2027-04-19",
+      "total_float_days": 40,
+      "forecast": {
+        "equipment_type": "ups",
+        "quoted_weeks": [
+          16.0,
+          20.0
+        ],
+        "p50_weeks": 18.9,
+        "p90_weeks": 23.1,
+        "slip_ratio_p50": 1.05,
+        "slip_ratio_p90": 1.16,
+        "basis": "5 past ups deliveries",
+        "confidence": 0.8,
+        "needs_human": false,
+        "sources": [
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 13,
+            "quote": "ups, 18, 18, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 14,
+            "quote": "ups, 16, 19, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 15,
+            "quote": "ups, 20, 21, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 16,
+            "quote": "ups, 18, 20, past project record (sample)"
+          },
+          {
+            "document": "delivery_history.csv",
+            "page": 1,
+            "line": 17,
+            "quote": "ups, 16, 16, past project record (sample)"
+          }
+        ]
+      },
+      "arrival": {
+        "p50": "2027-03-14",
+        "p90": "2027-04-12",
+        "clock_starts": "2026-11-02"
+      },
+      "days_late": {
+        "p50": -36,
+        "p90": -7
+      },
+      "risk": "low",
+      "assumption": null,
+      "actions": [],
+      "confidence": 0.8,
+      "needs_human": false
+    }
+  ]
+}

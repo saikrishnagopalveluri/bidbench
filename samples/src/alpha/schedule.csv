@@ -1,0 +1,6 @@
+activity_id,activity,start,total_float_days,needs_item
+A-300,Set switchgear SWGR-1 in MER-1,2027-07-26,10,SWGR-1
+A-310,Set generator GEN-1,2027-08-16,25,GEN-1
+A-320,Set UPS UPS-1,2027-05-03,40,UPS-1
+A-330,Set transformer TX-1 at pad,2027-09-06,5,TX-1
+A-340,Set chiller CH-1 on roof,2027-04-19,15,CH-1

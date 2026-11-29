@@ -1,0 +1,8 @@
+QUOTATION - Bidder C (sample bid written for the BidBench demo)
+Project Alpha switchgear package
+Base bid: $405,000
+Price includes equipment and delivery FOB jobsite, unloading and rigging, NETA acceptance testing.
+Warranty: 1 year.
+Exclusions: training; spare parts. Arc flash study by others.
+Lead time: 20-24 weeks after approved submittals
+Price valid 15 days. Assumes single shipment.

@@ -1,0 +1,10 @@
+QUOTATION - Bidder A (sample bid written for the BidBench demo)
+Project Alpha - 480 V switchgear, Section 26 23 00
+Base bid: $412,000
+Included: switchgear lineup as per submittal, delivery FOB jobsite, startup by field engineer (2 days), owner training 8 hours, warranty 18 months.
+Exclusions:
+- Unloading and rigging into MER-1
+- NETA acceptance testing
+- Arc flash study
+Lead time: 26-30 weeks after approved submittals
+Price valid for 30 days. Subject to copper price escalation at time of release.

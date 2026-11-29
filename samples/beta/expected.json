@@ -1,0 +1,6 @@
+{"note": "Written by hand BEFORE running BidBench on Project Beta, as the answer key.",
+ "compliance": {"1.2.A": "complies", "2.1.A": "complies", "2.1.B": "deviates", "2.1.C": "complies", "2.1.D": "complies",
+                "2.2.A": "deviates_or_unclear", "2.2.B": "complies", "2.2.C": "complies", "2.2.D": "complies_or_unclear"},
+ "leveling": {"Vendor P": {"3.1.A": "included", "3.2.A": "included", "3.2.B": "excluded", "3.3.A": "included", "1.2.A": "included"},
+              "Vendor Q": {"3.1.A": "excluded", "3.2.A": "short", "3.2.B": "included", "3.3.A": "excluded", "1.2.A": "not_mentioned"}},
+ "leveled_price": {"Vendor P": 623000, "Vendor Q": 617000}}

@@ -1,0 +1,22 @@
+PRODUCT DATA SUBMITTAL - LOW-VOLTAGE SWITCHGEAR
+Submitted by Bidder A for Project Alpha. Sample document written for the BidBench demo; manufacturer and model are fictitious.
+Manufacturer: Sample Electric Co. (fictitious)   Model: SAMPLE-LVS (fictitious)
+RATINGS
+System voltage: 480Y/277 V, 3 phase, 4 wire, 60 Hz
+Main bus rating: 4000 A continuous
+Bus material: silver-plated copper
+Short-circuit withstand rating: 50 kA rms symmetrical at 480 V
+Ground bus: 1/4 x 4 in copper
+<<<PAGE>>>
+CONSTRUCTION
+Enclosure: NEMA 1 indoor, front and rear access
+Section height: 90 in
+Listings: UL 1558
+CIRCUIT BREAKERS
+Main breaker: 4000 A frame, electrically operated, drawout
+Trip unit: LSI protection
+Breaker listings: UL 1066, ANSI C37.13
+METERING
+Power meter accuracy: 0.5 %
+WARRANTY
+Warranty: 18 months from shipment

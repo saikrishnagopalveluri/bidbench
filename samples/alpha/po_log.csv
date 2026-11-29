@@ -1,0 +1,5 @@
+po,item,equipment_type,vendor,po_date,submittal_approved,quoted_lead_weeks,promised_ship,status
+PO-102,Generator GEN-1 2000 kW,generator,Vendor G (sample),2026-09-01,2026-10-05,40-44,2027-07-30,in production
+PO-103,UPS UPS-1 750 kVA,ups,Vendor U (sample),2026-10-10,2026-11-02,16-20,2027-03-12,in production
+PO-104,Transformer TX-1 3000 kVA,transformer,Vendor T (sample),2026-08-15,2026-09-10,52-60,2027-10-15,in production
+PO-105,Chiller CH-1 500 tons,chiller,Vendor C2 (sample),2026-10-01,,20-24,,awaiting submittal

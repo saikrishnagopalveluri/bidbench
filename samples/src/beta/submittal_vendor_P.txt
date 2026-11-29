@@ -1,0 +1,11 @@
+PRODUCT DATA - WATER-COOLED CENTRIFUGAL CHILLER
+Vendor P submittal for Project Beta. Sample document; manufacturer and model are fictitious.
+Nominal cooling capacity: 520 tons
+Efficiency at full load: 0.58 kW/ton
+Power supply: 480 V / 3 ph / 60 Hz
+Sound pressure: 83 dBA at 1 m
+Refrigerant: R-134a
+Certification: AHRI 550/590 certified
+Safety: UL 1995, ASHRAE 15
+Starter: unit-mounted VFD
+Compressor warranty: 5 years parts and labour

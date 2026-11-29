@@ -1,0 +1,1447 @@
+{
+  "specialist": "package_evaluation",
+  "as_of": "2026-11-30",
+  "required_on_site": "2027-07-12",
+  "total_float_days": 10,
+  "need_source": {
+    "document": "schedule.csv",
+    "page": 1,
+    "line": 2,
+    "quote": "A-300, Set switchgear SWGR-1 in MER-1, 2027-07-26, 10, SWGR-1"
+  },
+  "options": [
+    {
+      "bidder": "Bidder A",
+      "leveled_price": 502500.0,
+      "base_bid": 412000.0,
+      "flags": [
+        "Scope not mentioned: 3.4.A. Confirm with bidder before award.",
+        "Price escalation clause: final price is not fixed.",
+        "Submittal deviates from spec on 4 items; must be resolved before release."
+      ],
+      "sources": [
+        {
+          "document": "bid_bidder_A.pdf",
+          "page": 1,
+          "line": 3,
+          "quote": "Base bid: $412,000"
+        },
+        {
+          "document": "bid_bidder_A.pdf",
+          "page": 1,
+          "line": 10,
+          "quote": "Lead time: 26-30 weeks after approved submittals"
+        }
+      ],
+      "forecast": {
+        "p50_weeks": 31.3,
+        "p90_weeks": 37.2,
+        "basis": "6 past switchgear deliveries",
+        "arrival_p50": "2027-07-28",
+        "arrival_p90": "2027-09-07",
+        "assumes": "award and submittal approval within 3 weeks of 2026-11-30"
+      },
+      "days_late": {
+        "p50": 16,
+        "p90": 57
+      },
+      "schedule_ok": "no",
+      "compliance": {
+        "complies": 6,
+        "deviates": 4,
+        "unclear": 3,
+        "missing": 0
+      }
+    },
+    {
+      "bidder": "Bidder B",
+      "leveled_price": 448500.0,
+      "base_bid": 448500.0,
+      "flags": [],
+      "sources": [
+        {
+          "document": "bid_bidder_B.pdf",
+          "page": 1,
+          "line": 3,
+          "quote": "Base bid: $448,500"
+        },
+        {
+          "document": "bid_bidder_B.pdf",
+          "page": 1,
+          "line": 12,
+          "quote": "Lead time: 34-38 weeks after approved submittals"
+        }
+      ],
+      "forecast": {
+        "p50_weeks": 40.2,
+        "p90_weeks": 47.1,
+        "basis": "6 past switchgear deliveries",
+        "arrival_p50": "2027-09-28",
+        "arrival_p90": "2027-11-15",
+        "assumes": "award and submittal approval within 3 weeks of 2026-11-30"
+      },
+      "days_late": {
+        "p50": 78,
+        "p90": 126
+      },
+      "schedule_ok": "no"
+    },
+    {
+      "bidder": "Bidder C",
+      "leveled_price": 458500.0,
+      "base_bid": 405000.0,
+      "flags": [
+        "Scope not mentioned: 3.2.B. Confirm with bidder before award."
+      ],
+      "sources": [
+        {
+          "document": "bid_bidder_C.pdf",
+          "page": 1,
+          "line": 3,
+          "quote": "Base bid: $405,000"
+        },
+        {
+          "document": "bid_bidder_C.pdf",
+          "page": 1,
+          "line": 7,
+          "quote": "Lead time: 20-24 weeks after approved submittals"
+        }
+      ],
+      "forecast": {
+        "p50_weeks": 24.6,
+        "p90_weeks": 29.7,
+        "basis": "6 past switchgear deliveries",
+        "arrival_p50": "2027-06-11",
+        "arrival_p90": "2027-07-16",
+        "assumes": "award and submittal approval within 3 weeks of 2026-11-30"
+      },
+      "days_late": {
+        "p50": -31,
+        "p90": 4
+      },
+      "schedule_ok": "yes"
+    }
+  ],
+  "recommendation": {
+    "award_to": "Bidder C",
+    "reasons": [
+      "Bidder C: leveled $458,500, P90 arrival 2027-07-16.",
+      "Bidder B is cheaper ($448,500) but is forecast 78 days late at P50 against the required-on-site date 2027-07-12. Paying $10,000 more protects the schedule.",
+      "Scope not mentioned: 3.2.B. Confirm with bidder before award."
+    ],
+    "confidence": 0.8,
+    "needs_human": true,
+    "why_human": "Award is irreversible and trades cost against schedule; a person signs off."
+  },
+  "trail": [
+    {
+      "step": 1,
+      "specialist": "bid_leveling",
+      "summary": [
+        {
+          "bidder": "Bidder B",
+          "leveled_price": 448500.0
+        },
+        {
+          "bidder": "Bidder C",
+          "leveled_price": 458500.0
+        },
+        {
+          "bidder": "Bidder A",
+          "leveled_price": 502500.0
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "specialist": "submittal_compliance",
+      "summary": {
+        "Bidder A": {
+          "complies": 6,
+          "deviates": 4,
+          "unclear": 3,
+          "missing": 0
+        }
+      }
+    },
+    {
+      "step": 3,
+      "specialist": "delivery_risk",
+      "summary": {
+        "Bidder A": "no",
+        "Bidder B": "no",
+        "Bidder C": "yes"
+      }
+    },
+    {
+      "step": 4,
+      "specialist": "package_decision",
+      "summary": "Bidder C"
+    }
+  ],
+  "detail": {
+    "leveling": {
+      "specialist": "bid_leveling",
+      "section": {
+        "number": "26 23 00",
+        "title": "LOW-VOLTAGE SWITCHGEAR"
+      },
+      "scope_items": [
+        {
+          "scope_id": "1.3.A",
+          "item": "manufacturer warranty",
+          "requirement": "Manufacturer warranty: not less than 2 years from substantial completion.",
+          "spec_source": {
+            "document": "spec_26_23_00.pdf",
+            "page": 1,
+            "line": 12,
+            "quote": "A. Manufacturer warranty: not less than 2 years from substantial completion."
+          }
+        },
+        {
+          "scope_id": "3.1.A",
+          "item": "delivery and rigging",
+          "requirement": "Delivery and rigging: deliver FOB jobsite, including unloading and rigging into MER-1.",
+          "spec_source": {
+            "document": "spec_26_23_00.pdf",
+            "page": 2,
+            "line": 14,
+            "quote": "A. Delivery and rigging: deliver FOB jobsite, including unloading and rigging into MER-1."
+          }
+        },
+        {
+          "scope_id": "3.2.A",
+          "item": "field testing",
+          "requirement": "Field testing: NETA ATS acceptance testing of all breakers and bus.",
+          "spec_source": {
+            "document": "spec_26_23_00.pdf",
+            "page": 2,
+            "line": 16,
+            "quote": "A. Field testing: NETA ATS acceptance testing of all breakers and bus."
+          }
+        },
+        {
+          "scope_id": "3.2.B",
+          "item": "startup",
+          "requirement": "Startup: manufacturer field engineer for startup, not less than 3 days on site.",
+          "spec_source": {
+            "document": "spec_26_23_00.pdf",
+            "page": 2,
+            "line": 17,
+            "quote": "B. Startup: manufacturer field engineer for startup, not less than 3 days on site."
+          }
+        },
+        {
+          "scope_id": "3.2.C",
+          "item": "arc flash study",
+          "requirement": "Arc flash study: arc flash and coordination study with equipment labels.",
+          "spec_source": {
+            "document": "spec_26_23_00.pdf",
+            "page": 2,
+            "line": 18,
+            "quote": "C. Arc flash study: arc flash and coordination study with equipment labels."
+          }
+        },
+        {
+          "scope_id": "3.3.A",
+          "item": "training",
+          "requirement": "Training: not less than 8 hours of owner training on site.",
+          "spec_source": {
+            "document": "spec_26_23_00.pdf",
+            "page": 2,
+            "line": 20,
+            "quote": "A. Training: not less than 8 hours of owner training on site."
+          }
+        },
+        {
+          "scope_id": "3.4.A",
+          "item": "spare parts",
+          "requirement": "Spare parts: one spare 1600 A drawout breaker. spec_26_23_00 - sample document written for the BidBench demo",
+          "spec_source": {
+            "document": "spec_26_23_00.pdf",
+            "page": 2,
+            "line": 22,
+            "quote": "A. Spare parts: one spare 1600 A drawout breaker."
+          }
+        }
+      ],
+      "allowances_used": true,
+      "bids": [
+        {
+          "bidder": "Bidder A",
+          "document": "bid_bidder_A.pdf",
+          "base_bid": {
+            "amount": 412000.0,
+            "source": {
+              "document": "bid_bidder_A.pdf",
+              "page": 1,
+              "line": 3,
+              "quote": "Base bid: $412,000"
+            }
+          },
+          "adjustments_total": 90500.0,
+          "leveled_price": 502500.0,
+          "lead_time": {
+            "min_weeks": 26,
+            "max_weeks": 30,
+            "source": {
+              "document": "bid_bidder_A.pdf",
+              "page": 1,
+              "line": 10,
+              "quote": "Lead time: 26-30 weeks after approved submittals"
+            }
+          },
+          "validity": {
+            "days": 30,
+            "source": {
+              "document": "bid_bidder_A.pdf",
+              "page": 1,
+              "line": 11,
+              "quote": "Price valid for 30 days. Subject to copper price escalation at time of release."
+            }
+          },
+          "scope": [
+            {
+              "scope_id": "1.3.A",
+              "item": "manufacturer warranty",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 1,
+                "line": 12,
+                "quote": "A. Manufacturer warranty: not less than 2 years from substantial completion."
+              },
+              "status": "short",
+              "evidence": [
+                {
+                  "document": "bid_bidder_A.pdf",
+                  "page": 1,
+                  "line": 5,
+                  "quote": "training 8 hours, warranty 18 months."
+                }
+              ],
+              "note": "Bid offers 18 months; spec requires min 2 years",
+              "adjustment": {
+                "amount": 9000.0,
+                "basis": "Estimator allowance (sample)",
+                "source": {
+                  "document": "estimator_allowances.csv",
+                  "page": 1,
+                  "line": 2,
+                  "quote": "1.3.A, Warranty extension to 2 years, 9000"
+                }
+              }
+            },
+            {
+              "scope_id": "3.1.A",
+              "item": "delivery and rigging",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 14,
+                "quote": "A. Delivery and rigging: deliver FOB jobsite, including unloading and rigging into MER-1."
+              },
+              "status": "excluded",
+              "evidence": [
+                {
+                  "document": "bid_bidder_A.pdf",
+                  "page": 1,
+                  "line": 7,
+                  "quote": "- Unloading and rigging into MER-1"
+                }
+              ],
+              "adjustment": {
+                "amount": 18000.0,
+                "basis": "Estimator allowance (sample)",
+                "source": {
+                  "document": "estimator_allowances.csv",
+                  "page": 1,
+                  "line": 3,
+                  "quote": "3.1.A, Unloading and rigging, 18000"
+                }
+              }
+            },
+            {
+              "scope_id": "3.2.A",
+              "item": "field testing",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 16,
+                "quote": "A. Field testing: NETA ATS acceptance testing of all breakers and bus."
+              },
+              "status": "excluded",
+              "evidence": [
+                {
+                  "document": "bid_bidder_A.pdf",
+                  "page": 1,
+                  "line": 8,
+                  "quote": "- NETA acceptance testing"
+                }
+              ],
+              "adjustment": {
+                "amount": 22000.0,
+                "basis": "Estimator allowance (sample)",
+                "source": {
+                  "document": "estimator_allowances.csv",
+                  "page": 1,
+                  "line": 4,
+                  "quote": "3.2.A, NETA acceptance testing, 22000"
+                }
+              }
+            },
+            {
+              "scope_id": "3.2.B",
+              "item": "startup",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 17,
+                "quote": "B. Startup: manufacturer field engineer for startup, not less than 3 days on site."
+              },
+              "status": "short",
+              "evidence": [
+                {
+                  "document": "bid_bidder_A.pdf",
+                  "page": 1,
+                  "line": 4,
+                  "quote": "Included: switchgear lineup as per submittal, delivery FOB jobsite, startup by field engineer (2 days), owner"
+                }
+              ],
+              "note": "Bid offers 2 days; spec requires min 3 days",
+              "adjustment": {
+                "amount": 6500.0,
+                "basis": "Estimator allowance (sample)",
+                "source": {
+                  "document": "estimator_allowances.csv",
+                  "page": 1,
+                  "line": 5,
+                  "quote": "3.2.B, Startup extra days, 6500"
+                }
+              }
+            },
+            {
+              "scope_id": "3.2.C",
+              "item": "arc flash study",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 18,
+                "quote": "C. Arc flash study: arc flash and coordination study with equipment labels."
+              },
+              "status": "excluded",
+              "evidence": [
+                {
+                  "document": "bid_bidder_A.pdf",
+                  "page": 1,
+                  "line": 9,
+                  "quote": "- Arc flash study"
+                }
+              ],
+              "adjustment": {
+                "amount": 14000.0,
+                "basis": "Estimator allowance (sample)",
+                "source": {
+                  "document": "estimator_allowances.csv",
+                  "page": 1,
+                  "line": 6,
+                  "quote": "3.2.C, Arc flash study, 14000"
+                }
+              }
+            },
+            {
+              "scope_id": "3.3.A",
+              "item": "training",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 20,
+                "quote": "A. Training: not less than 8 hours of owner training on site."
+              },
+              "status": "included",
+              "evidence": [
+                {
+                  "document": "bid_bidder_A.pdf",
+                  "page": 1,
+                  "line": 5,
+                  "quote": "training 8 hours, warranty 18 months."
+                }
+              ]
+            },
+            {
+              "scope_id": "3.4.A",
+              "item": "spare parts",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 22,
+                "quote": "A. Spare parts: one spare 1600 A drawout breaker."
+              },
+              "status": "not_mentioned",
+              "evidence": [],
+              "note": "The bid neither includes nor excludes this. Ask the bidder to confirm.",
+              "adjustment": {
+                "amount": 21000.0,
+                "basis": "Estimator allowance (sample)",
+                "source": {
+                  "document": "estimator_allowances.csv",
+                  "page": 1,
+                  "line": 8,
+                  "quote": "3.4.A, Spare 1600 A breaker, 21000"
+                }
+              }
+            }
+          ],
+          "exclusions": [
+            {
+              "text": "Unloading and rigging into MER-1",
+              "source": {
+                "document": "bid_bidder_A.pdf",
+                "page": 1,
+                "line": 7,
+                "quote": "- Unloading and rigging into MER-1"
+              }
+            },
+            {
+              "text": "NETA acceptance testing",
+              "source": {
+                "document": "bid_bidder_A.pdf",
+                "page": 1,
+                "line": 8,
+                "quote": "- NETA acceptance testing"
+              }
+            },
+            {
+              "text": "Arc flash study",
+              "source": {
+                "document": "bid_bidder_A.pdf",
+                "page": 1,
+                "line": 9,
+                "quote": "- Arc flash study"
+              }
+            }
+          ],
+          "qualifications": [
+            {
+              "text": "Price valid for 30 days.",
+              "source": {
+                "document": "bid_bidder_A.pdf",
+                "page": 1,
+                "line": 11,
+                "quote": "Price valid for 30 days."
+              }
+            },
+            {
+              "text": "Subject to copper price escalation at time of release.",
+              "source": {
+                "document": "bid_bidder_A.pdf",
+                "page": 1,
+                "line": 11,
+                "quote": "Subject to copper price escalation at time of release."
+              }
+            }
+          ],
+          "flags": [
+            "Scope not mentioned: 3.4.A. Confirm with bidder before award.",
+            "Price escalation clause: final price is not fixed."
+          ],
+          "confidence": 0.84,
+          "needs_human": false
+        },
+        {
+          "bidder": "Bidder B",
+          "document": "bid_bidder_B.pdf",
+          "base_bid": {
+            "amount": 448500.0,
+            "source": {
+              "document": "bid_bidder_B.pdf",
+              "page": 1,
+              "line": 3,
+              "quote": "Base bid: $448,500"
+            }
+          },
+          "adjustments_total": 0.0,
+          "leveled_price": 448500.0,
+          "lead_time": {
+            "min_weeks": 34,
+            "max_weeks": 38,
+            "source": {
+              "document": "bid_bidder_B.pdf",
+              "page": 1,
+              "line": 12,
+              "quote": "Lead time: 34-38 weeks after approved submittals"
+            }
+          },
+          "validity": {
+            "days": 60,
+            "source": {
+              "document": "bid_bidder_B.pdf",
+              "page": 1,
+              "line": 13,
+              "quote": "Firm price for 60 days."
+            }
+          },
+          "scope": [
+            {
+              "scope_id": "1.3.A",
+              "item": "manufacturer warranty",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 1,
+                "line": 12,
+                "quote": "A. Manufacturer warranty: not less than 2 years from substantial completion."
+              },
+              "status": "included",
+              "evidence": [
+                {
+                  "document": "bid_bidder_B.pdf",
+                  "page": 1,
+                  "line": 11,
+                  "quote": "- Warranty: 2 years from substantial completion"
+                }
+              ]
+            },
+            {
+              "scope_id": "3.1.A",
+              "item": "delivery and rigging",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 14,
+                "quote": "A. Delivery and rigging: deliver FOB jobsite, including unloading and rigging into MER-1."
+              },
+              "status": "included",
+              "evidence": [
+                {
+                  "document": "bid_bidder_B.pdf",
+                  "page": 1,
+                  "line": 5,
+                  "quote": "- Delivery FOB jobsite with unloading and rigging into MER-1"
+                }
+              ]
+            },
+            {
+              "scope_id": "3.2.A",
+              "item": "field testing",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 16,
+                "quote": "A. Field testing: NETA ATS acceptance testing of all breakers and bus."
+              },
+              "status": "included",
+              "evidence": [
+                {
+                  "document": "bid_bidder_B.pdf",
+                  "page": 1,
+                  "line": 6,
+                  "quote": "- NETA ATS acceptance testing"
+                }
+              ]
+            },
+            {
+              "scope_id": "3.2.B",
+              "item": "startup",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 17,
+                "quote": "B. Startup: manufacturer field engineer for startup, not less than 3 days on site."
+              },
+              "status": "included",
+              "evidence": [
+                {
+                  "document": "bid_bidder_B.pdf",
+                  "page": 1,
+                  "line": 7,
+                  "quote": "- Startup: 3 days of field engineer on site"
+                }
+              ]
+            },
+            {
+              "scope_id": "3.2.C",
+              "item": "arc flash study",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 18,
+                "quote": "C. Arc flash study: arc flash and coordination study with equipment labels."
+              },
+              "status": "included",
+              "evidence": [
+                {
+                  "document": "bid_bidder_B.pdf",
+                  "page": 1,
+                  "line": 8,
+                  "quote": "- Arc flash and coordination study with labels"
+                }
+              ]
+            },
+            {
+              "scope_id": "3.3.A",
+              "item": "training",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 20,
+                "quote": "A. Training: not less than 8 hours of owner training on site."
+              },
+              "status": "included",
+              "evidence": [
+                {
+                  "document": "bid_bidder_B.pdf",
+                  "page": 1,
+                  "line": 9,
+                  "quote": "- Owner training: 8 hours"
+                }
+              ]
+            },
+            {
+              "scope_id": "3.4.A",
+              "item": "spare parts",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 22,
+                "quote": "A. Spare parts: one spare 1600 A drawout breaker."
+              },
+              "status": "included",
+              "evidence": [
+                {
+                  "document": "bid_bidder_B.pdf",
+                  "page": 1,
+                  "line": 10,
+                  "quote": "- Spare parts: one spare 1600 A drawout breaker"
+                }
+              ]
+            }
+          ],
+          "exclusions": [],
+          "qualifications": [
+            {
+              "text": "Firm price for 60 days.",
+              "source": {
+                "document": "bid_bidder_B.pdf",
+                "page": 1,
+                "line": 13,
+                "quote": "Firm price for 60 days."
+              }
+            }
+          ],
+          "flags": [],
+          "confidence": 0.9,
+          "needs_human": false
+        },
+        {
+          "bidder": "Bidder C",
+          "document": "bid_bidder_C.pdf",
+          "base_bid": {
+            "amount": 405000.0,
+            "source": {
+              "document": "bid_bidder_C.pdf",
+              "page": 1,
+              "line": 3,
+              "quote": "Base bid: $405,000"
+            }
+          },
+          "adjustments_total": 53500.0,
+          "leveled_price": 458500.0,
+          "lead_time": {
+            "min_weeks": 20,
+            "max_weeks": 24,
+            "source": {
+              "document": "bid_bidder_C.pdf",
+              "page": 1,
+              "line": 7,
+              "quote": "Lead time: 20-24 weeks after approved submittals"
+            }
+          },
+          "validity": {
+            "days": 15,
+            "source": {
+              "document": "bid_bidder_C.pdf",
+              "page": 1,
+              "line": 8,
+              "quote": "Price valid 15 days. Assumes single shipment."
+            }
+          },
+          "scope": [
+            {
+              "scope_id": "1.3.A",
+              "item": "manufacturer warranty",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 1,
+                "line": 12,
+                "quote": "A. Manufacturer warranty: not less than 2 years from substantial completion."
+              },
+              "status": "short",
+              "evidence": [
+                {
+                  "document": "bid_bidder_C.pdf",
+                  "page": 1,
+                  "line": 5,
+                  "quote": "Warranty: 1 year."
+                }
+              ],
+              "note": "Bid offers 1 year; spec requires min 2 years",
+              "adjustment": {
+                "amount": 9000.0,
+                "basis": "Estimator allowance (sample)",
+                "source": {
+                  "document": "estimator_allowances.csv",
+                  "page": 1,
+                  "line": 2,
+                  "quote": "1.3.A, Warranty extension to 2 years, 9000"
+                }
+              }
+            },
+            {
+              "scope_id": "3.1.A",
+              "item": "delivery and rigging",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 14,
+                "quote": "A. Delivery and rigging: deliver FOB jobsite, including unloading and rigging into MER-1."
+              },
+              "status": "included",
+              "evidence": [
+                {
+                  "document": "bid_bidder_C.pdf",
+                  "page": 1,
+                  "line": 4,
+                  "quote": "Price includes equipment and delivery FOB jobsite, unloading and rigging, NETA acceptance testing."
+                }
+              ]
+            },
+            {
+              "scope_id": "3.2.A",
+              "item": "field testing",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 16,
+                "quote": "A. Field testing: NETA ATS acceptance testing of all breakers and bus."
+              },
+              "status": "included",
+              "evidence": [
+                {
+                  "document": "bid_bidder_C.pdf",
+                  "page": 1,
+                  "line": 4,
+                  "quote": "Price includes equipment and delivery FOB jobsite, unloading and rigging, NETA acceptance testing."
+                }
+              ]
+            },
+            {
+              "scope_id": "3.2.B",
+              "item": "startup",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 17,
+                "quote": "B. Startup: manufacturer field engineer for startup, not less than 3 days on site."
+              },
+              "status": "not_mentioned",
+              "evidence": [],
+              "note": "The bid neither includes nor excludes this. Ask the bidder to confirm.",
+              "adjustment": {
+                "amount": 6500.0,
+                "basis": "Estimator allowance (sample)",
+                "source": {
+                  "document": "estimator_allowances.csv",
+                  "page": 1,
+                  "line": 5,
+                  "quote": "3.2.B, Startup extra days, 6500"
+                }
+              }
+            },
+            {
+              "scope_id": "3.2.C",
+              "item": "arc flash study",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 18,
+                "quote": "C. Arc flash study: arc flash and coordination study with equipment labels."
+              },
+              "status": "excluded",
+              "evidence": [
+                {
+                  "document": "bid_bidder_C.pdf",
+                  "page": 1,
+                  "line": 6,
+                  "quote": "Arc flash study by others"
+                }
+              ],
+              "adjustment": {
+                "amount": 14000.0,
+                "basis": "Estimator allowance (sample)",
+                "source": {
+                  "document": "estimator_allowances.csv",
+                  "page": 1,
+                  "line": 6,
+                  "quote": "3.2.C, Arc flash study, 14000"
+                }
+              }
+            },
+            {
+              "scope_id": "3.3.A",
+              "item": "training",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 20,
+                "quote": "A. Training: not less than 8 hours of owner training on site."
+              },
+              "status": "excluded",
+              "evidence": [
+                {
+                  "document": "bid_bidder_C.pdf",
+                  "page": 1,
+                  "line": 6,
+                  "quote": "training"
+                }
+              ],
+              "adjustment": {
+                "amount": 3000.0,
+                "basis": "Estimator allowance (sample)",
+                "source": {
+                  "document": "estimator_allowances.csv",
+                  "page": 1,
+                  "line": 7,
+                  "quote": "3.3.A, Owner training, 3000"
+                }
+              }
+            },
+            {
+              "scope_id": "3.4.A",
+              "item": "spare parts",
+              "spec_source": {
+                "document": "spec_26_23_00.pdf",
+                "page": 2,
+                "line": 22,
+                "quote": "A. Spare parts: one spare 1600 A drawout breaker."
+              },
+              "status": "excluded",
+              "evidence": [
+                {
+                  "document": "bid_bidder_C.pdf",
+                  "page": 1,
+                  "line": 6,
+                  "quote": "spare parts"
+                }
+              ],
+              "adjustment": {
+                "amount": 21000.0,
+                "basis": "Estimator allowance (sample)",
+                "source": {
+                  "document": "estimator_allowances.csv",
+                  "page": 1,
+                  "line": 8,
+                  "quote": "3.4.A, Spare 1600 A breaker, 21000"
+                }
+              }
+            }
+          ],
+          "exclusions": [
+            {
+              "text": "training",
+              "source": {
+                "document": "bid_bidder_C.pdf",
+                "page": 1,
+                "line": 6,
+                "quote": "training"
+              }
+            },
+            {
+              "text": "spare parts",
+              "source": {
+                "document": "bid_bidder_C.pdf",
+                "page": 1,
+                "line": 6,
+                "quote": "spare parts"
+              }
+            },
+            {
+              "text": "Arc flash study by others",
+              "source": {
+                "document": "bid_bidder_C.pdf",
+                "page": 1,
+                "line": 6,
+                "quote": "Arc flash study by others"
+              }
+            }
+          ],
+          "qualifications": [
+            {
+              "text": "Price valid 15 days.",
+              "source": {
+                "document": "bid_bidder_C.pdf",
+                "page": 1,
+                "line": 8,
+                "quote": "Price valid 15 days."
+              }
+            },
+            {
+              "text": "Assumes single shipment.",
+              "source": {
+                "document": "bid_bidder_C.pdf",
+                "page": 1,
+                "line": 8,
+                "quote": "Assumes single shipment."
+              }
+            }
+          ],
+          "flags": [
+            "Scope not mentioned: 3.2.B. Confirm with bidder before award."
+          ],
+          "confidence": 0.84,
+          "needs_human": false
+        }
+      ],
+      "ranking": [
+        {
+          "bidder": "Bidder B",
+          "leveled_price": 448500.0
+        },
+        {
+          "bidder": "Bidder C",
+          "leveled_price": 458500.0
+        },
+        {
+          "bidder": "Bidder A",
+          "leveled_price": 502500.0
+        }
+      ],
+      "recommendation": {
+        "award_to": "Bidder B",
+        "reasons": [
+          "Lowest leveled price: $448,500 (base $448,500 + $0 for missing scope).",
+          "Bidder C has the lowest base bid ($405,000) but levels to $458,500 once its exclusions are priced.",
+          "Next: Bidder C at $458,500 ($10,000 more)."
+        ],
+        "confidence": 0.9,
+        "needs_human": true,
+        "why_human": "Awarding a contract cannot be undone; Bidbench recommends, a person decides."
+      }
+    },
+    "compliance": {
+      "Bidder A": {
+        "specialist": "submittal_compliance",
+        "spec": "spec_26_23_00.pdf",
+        "submittal": "submittal_bidder_A.pdf",
+        "section": {
+          "number": "26 23 00",
+          "title": "LOW-VOLTAGE SWITCHGEAR"
+        },
+        "summary": {
+          "complies": 6,
+          "deviates": 4,
+          "unclear": 3,
+          "missing": 0
+        },
+        "needs_human_count": 3,
+        "recommendation": "Revise and resubmit",
+        "findings": [
+          {
+            "requirement_id": "1.3.A",
+            "requirement": "Manufacturer warranty: not less than 2 years from substantial completion.",
+            "kind": "numeric",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 1,
+              "line": 12,
+              "quote": "A. Manufacturer warranty: not less than 2 years from substantial completion."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 2,
+                "line": 12,
+                "quote": "Warranty: 18 months from shipment"
+              }
+            ],
+            "checks": [
+              {
+                "required": "2 years",
+                "bound": "min",
+                "submitted": [
+                  "18 months"
+                ],
+                "ok": false
+              }
+            ],
+            "status": "deviates",
+            "confidence": 0.92,
+            "needs_human": false,
+            "reason": "required min 2 years, submitted 18 months"
+          },
+          {
+            "requirement_id": "2.1.A",
+            "requirement": "System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.",
+            "kind": "numeric",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 1,
+              "line": 15,
+              "quote": "A. System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 1,
+                "line": 6,
+                "quote": "System voltage: 480Y/277 V, 3 phase, 4 wire, 60 Hz"
+              }
+            ],
+            "checks": [
+              {
+                "required": "480 V",
+                "bound": "exact",
+                "submitted": [
+                  "480 V",
+                  "277 V"
+                ],
+                "ok": true
+              },
+              {
+                "required": "277 V",
+                "bound": "exact",
+                "submitted": [
+                  "480 V",
+                  "277 V"
+                ],
+                "ok": true
+              },
+              {
+                "required": "60 Hz",
+                "bound": "exact",
+                "submitted": [
+                  "60 Hz"
+                ],
+                "ok": true
+              }
+            ],
+            "status": "complies",
+            "confidence": 0.95,
+            "needs_human": false,
+            "reason": "required exact 480 V, submitted 480 V, 277 V; required exact 277 V, submitted 480 V, 277 V; required exact 60 Hz, submitted 60 Hz"
+          },
+          {
+            "requirement_id": "2.1.B",
+            "requirement": "Main bus continuous rating: not less than 4000 A.",
+            "kind": "numeric",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 1,
+              "line": 16,
+              "quote": "B. Main bus continuous rating: not less than 4000 A."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 1,
+                "line": 7,
+                "quote": "Main bus rating: 4000 A continuous"
+              }
+            ],
+            "checks": [
+              {
+                "required": "4000 A",
+                "bound": "min",
+                "submitted": [
+                  "4000 A"
+                ],
+                "ok": true
+              }
+            ],
+            "status": "complies",
+            "confidence": 0.95,
+            "needs_human": false,
+            "reason": "required min 4000 A, submitted 4000 A"
+          },
+          {
+            "requirement_id": "2.1.C",
+            "requirement": "Short-circuit rating: not less than 65 kA rms symmetrical at 480 V.",
+            "kind": "numeric",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 1,
+              "line": 17,
+              "quote": "C. Short-circuit rating: not less than 65 kA rms symmetrical at 480 V."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 1,
+                "line": 9,
+                "quote": "Short-circuit withstand rating: 50 kA rms symmetrical at 480 V"
+              }
+            ],
+            "checks": [
+              {
+                "required": "65 kA rms",
+                "bound": "min",
+                "submitted": [
+                  "50 kA rms"
+                ],
+                "ok": false
+              },
+              {
+                "required": "480 V",
+                "bound": "min",
+                "submitted": [
+                  "480 V"
+                ],
+                "ok": true
+              }
+            ],
+            "status": "deviates",
+            "confidence": 0.92,
+            "needs_human": false,
+            "reason": "required min 65 kA rms, submitted 50 kA rms"
+          },
+          {
+            "requirement_id": "2.1.D",
+            "requirement": "Ground bus: sized not less than 25 % of the main bus continuous rating. spec_26_23_00 - sample document written for the BidBench demo",
+            "kind": "numeric",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 1,
+              "line": 18,
+              "quote": "D. Ground bus: sized not less than 25 % of the main bus continuous rating."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 1,
+                "line": 10,
+                "quote": "Ground bus: 1/4 x 4 in copper"
+              }
+            ],
+            "checks": [],
+            "status": "unclear",
+            "confidence": 0.45,
+            "needs_human": true,
+            "reason": "Matching line found but it does not state 25 %."
+          },
+          {
+            "requirement_id": "2.2.A",
+            "requirement": "Enclosure: NEMA 1, indoor, front and rear accessible.",
+            "kind": "nema",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 2,
+              "line": 2,
+              "quote": "A. Enclosure: NEMA 1, indoor, front and rear accessible."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 2,
+                "line": 2,
+                "quote": "Enclosure: NEMA 1 indoor, front and rear access"
+              }
+            ],
+            "status": "complies",
+            "confidence": 0.95,
+            "needs_human": false,
+            "reason": "NEMA 1 as required."
+          },
+          {
+            "requirement_id": "2.2.B",
+            "requirement": "Bus material: tin-plated copper.",
+            "kind": "text",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 2,
+              "line": 3,
+              "quote": "B. Bus material: tin-plated copper."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 1,
+                "line": 8,
+                "quote": "Bus material: silver-plated copper"
+              }
+            ],
+            "status": "unclear",
+            "confidence": 0.4,
+            "needs_human": true,
+            "reason": "Wording differs: spec has tin-plated; submittal has silver-plated. Possible deviation; needs an engineer's judgment."
+          },
+          {
+            "requirement_id": "2.2.C",
+            "requirement": "Switchgear standards: comply with UL 1558 and IEEE C37.20.1.",
+            "kind": "standard",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 2,
+              "line": 4,
+              "quote": "C. Switchgear standards: comply with UL 1558 and IEEE C37.20.1."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 2,
+                "line": 4,
+                "quote": "Listings: UL 1558"
+              }
+            ],
+            "status": "deviates",
+            "confidence": 0.85,
+            "needs_human": false,
+            "reason": "Required standards not stated in the submittal: IEEEC37.20.1. Present: UL1558."
+          },
+          {
+            "requirement_id": "2.2.D",
+            "requirement": "Section height: not more than 92 in.",
+            "kind": "numeric",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 2,
+              "line": 5,
+              "quote": "D. Section height: not more than 92 in."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 2,
+                "line": 3,
+                "quote": "Section height: 90 in"
+              }
+            ],
+            "checks": [
+              {
+                "required": "92 in",
+                "bound": "max",
+                "submitted": [
+                  "90 in"
+                ],
+                "ok": true
+              }
+            ],
+            "status": "complies",
+            "confidence": 0.95,
+            "needs_human": false,
+            "reason": "required max 92 in, submitted 90 in"
+          },
+          {
+            "requirement_id": "2.3.A",
+            "requirement": "Main breaker: 4000 A frame, electrically operated, drawout.",
+            "kind": "numeric",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 2,
+              "line": 7,
+              "quote": "A. Main breaker: 4000 A frame, electrically operated, drawout."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 2,
+                "line": 6,
+                "quote": "Main breaker: 4000 A frame, electrically operated, drawout"
+              }
+            ],
+            "checks": [
+              {
+                "required": "4000 A",
+                "bound": "exact",
+                "submitted": [
+                  "4000 A"
+                ],
+                "ok": true
+              }
+            ],
+            "status": "complies",
+            "confidence": 0.95,
+            "needs_human": false,
+            "reason": "required exact 4000 A, submitted 4000 A"
+          },
+          {
+            "requirement_id": "2.3.B",
+            "requirement": "Trip units: LSIG protection with ground-fault alarm.",
+            "kind": "text",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 2,
+              "line": 8,
+              "quote": "B. Trip units: LSIG protection with ground-fault alarm."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 2,
+                "line": 7,
+                "quote": "Trip unit: LSI protection"
+              }
+            ],
+            "status": "unclear",
+            "confidence": 0.4,
+            "needs_human": true,
+            "reason": "Wording differs: spec has alarm, ground-fault, lsig; submittal has lsi. Possible deviation; needs an engineer's judgment."
+          },
+          {
+            "requirement_id": "2.3.C",
+            "requirement": "Breaker standards: UL 1066 and ANSI C37.13.",
+            "kind": "standard",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 2,
+              "line": 9,
+              "quote": "C. Breaker standards: UL 1066 and ANSI C37.13."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 2,
+                "line": 8,
+                "quote": "Breaker listings: UL 1066, ANSI C37.13"
+              }
+            ],
+            "status": "complies",
+            "confidence": 0.9,
+            "needs_human": false,
+            "reason": "All required standards stated: ANSIC37.13, UL1066."
+          },
+          {
+            "requirement_id": "2.4.A",
+            "requirement": "Meter accuracy: not more than 0.2 % error.",
+            "kind": "numeric",
+            "spec_source": {
+              "document": "spec_26_23_00.pdf",
+              "page": 2,
+              "line": 11,
+              "quote": "A. Meter accuracy: not more than 0.2 % error."
+            },
+            "submittal_sources": [
+              {
+                "document": "submittal_bidder_A.pdf",
+                "page": 2,
+                "line": 10,
+                "quote": "Power meter accuracy: 0.5 %"
+              }
+            ],
+            "checks": [
+              {
+                "required": "0.2 %",
+                "bound": "max",
+                "submitted": [
+                  "0.5 %"
+                ],
+                "ok": false
+              }
+            ],
+            "status": "deviates",
+            "confidence": 0.92,
+            "needs_human": false,
+            "reason": "required max 0.2 %, submitted 0.5 %"
+          }
+        ]
+      }
+    }
+  }
+}

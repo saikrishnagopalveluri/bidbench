@@ -1,0 +1,41 @@
+SECTION 26 23 00 - LOW-VOLTAGE SWITCHGEAR
+Sample specification written for the BidBench demo (Project Alpha). Not a real project document.
+PART 1 - GENERAL
+1.1 SUMMARY
+A. Section includes metal-enclosed low-voltage power circuit breaker switchgear for Project Alpha, main electrical room MER-1.
+1.2 SUBMITTALS
+A. Product data: rated values, dimensions, weights and breaker data for each section.
+B. Shop drawings: one-line diagram, front elevations and conduit entry locations.
+C. Factory test reports: certified copies within 14 days after factory testing.
+1.3 WARRANTY
+A. Manufacturer warranty: not less than 2 years from substantial completion.
+PART 2 - PRODUCTS
+2.1 RATINGS
+A. System voltage: 480Y/277 V, 3-phase, 4-wire, 60 Hz.
+B. Main bus continuous rating: not less than 4000 A.
+C. Short-circuit rating: not less than 65 kA rms symmetrical at 480 V.
+D. Ground bus: sized not less than 25 % of the main bus continuous rating.
+<<<PAGE>>>
+2.2 CONSTRUCTION
+A. Enclosure: NEMA 1, indoor, front and rear accessible.
+B. Bus material: tin-plated copper.
+C. Switchgear standards: comply with UL 1558 and IEEE C37.20.1.
+D. Section height: not more than 92 in.
+2.3 CIRCUIT BREAKERS
+A. Main breaker: 4000 A frame, electrically operated, drawout.
+B. Trip units: LSIG protection with ground-fault alarm.
+C. Breaker standards: UL 1066 and ANSI C37.13.
+2.4 METERING
+A. Meter accuracy: not more than 0.2 % error.
+PART 3 - EXECUTION
+3.1 DELIVERY
+A. Delivery and rigging: deliver FOB jobsite, including unloading and rigging into MER-1.
+3.2 FIELD QUALITY CONTROL
+A. Field testing: NETA ATS acceptance testing of all breakers and bus.
+B. Startup: manufacturer field engineer for startup, not less than 3 days on site.
+C. Arc flash study: arc flash and coordination study with equipment labels.
+3.3 TRAINING
+A. Training: not less than 8 hours of owner training on site.
+3.4 SPARE PARTS
+A. Spare parts: one spare 1600 A drawout breaker.
+END OF SECTION 26 23 00
