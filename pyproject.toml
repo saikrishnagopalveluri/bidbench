@@ -9,7 +9,7 @@ description = "Construction procurement specialist agents (spec reading, submitt
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
-dependencies = ["mcp>=1.2", "pymupdf>=1.24"]
+dependencies = ["mcp>=1.2,<2", "pymupdf>=1.24"]
 
 [project.optional-dependencies]
 test = ["pytest>=8"]

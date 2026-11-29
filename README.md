@@ -34,7 +34,7 @@ BidBench uses **no AI model and no external API**. It is deterministic parsing a
 ## Run it
 
 ```bash
-pip install -e .            # Python 3.10+; depends on mcp and pymupdf
+pip install -e .            # Python 3.10+; depends on mcp (v1) and pymupdf
 bidbench demo               # runs every specialist on the sample package and writes out/report.md
 bidbench-mcp                # starts the MCP server (stdio)
 bidbench-mcp --http         # or streamable HTTP on http://127.0.0.1:8765/mcp
