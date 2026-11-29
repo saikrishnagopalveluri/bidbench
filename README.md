@@ -7,6 +7,8 @@ BidBench is a suite of **construction procurement specialist agents** served as 
 
 Built for the **Kaya AI Grand Challenge, Track 03: Vertical Agents (Amber sub-agents)**, Student division, by Team DOT, ICFAI Business School, Hyderabad.
 
+**Demo video (2.5 min):** https://youtu.be/3dIjLlZvEdU (also in this repo as `demo/BidBench_demo.mp4`, built from real output by `tools/make_video.py`)
+
 ## The specialists (MCP tools)
 
 | Tool | What it does | Input | Output |
